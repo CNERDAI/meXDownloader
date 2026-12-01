@@ -1,0 +1,10 @@
+node_modules
+.git
+.agents
+.cnerd
+.env*
+.DS_Store
+npm-debug.log*
+
+__pycache__/
+*.pyc

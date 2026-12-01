@@ -1,0 +1,19 @@
+# Self-hosting example. Steps:
+#   1. cp .env.example .env     (add your proxy URL)
+#   2. npm ci && npm run build  (creates dist/)
+#   3. docker compose up -d --build
+# The app is then at http://127.0.0.1:3030
+services:
+  x-downloader:
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+      args:
+        YTDLP_REFRESH_DATE: ${YTDLP_REFRESH_DATE:-manual}
+    image: mexdownloader:local
+    env_file:
+      - .env
+    ports:
+      # Local only. Put a reverse proxy or tunnel in front for public access.
+      - "127.0.0.1:3030:3000"
+    restart: unless-stopped

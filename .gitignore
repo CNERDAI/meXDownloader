@@ -1,0 +1,49 @@
+node_modules/
+.next/
+.turbo/
+.cache/
+dist/
+build/
+coverage/
+.vercel/
+.here/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+*.sqlite
+*.db
+*.zip
+*.tar
+*.gz
+
+# Secrets and local config
+.env.*
+!.env.example
+
+# Private: owner's server deploy tooling and release records (kept locally)
+scripts/deploy.sh
+scripts/deploy-ssh
+scripts/deploy-vps.py
+scripts/remote-docker-deploy.sh
+docs/deployment.md
+docs/releases/
+
+# Private: internal project notes and AI agent tooling (kept locally)
+PROJECT.md
+ARCHITECTURE.md
+KNOWN_ISSUES.md
+TODO.md
+AGENTS.md
+AGENTS.*.md
+CLAUDE.md
+.agents/
+.claude/
+.cnerd/
+CNERD Analysis/
+marketing/
+*.sync-conflict-*
+
+__pycache__/
+*.pyc
